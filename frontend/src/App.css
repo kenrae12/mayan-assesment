@@ -1,0 +1,176 @@
+.app {
+  max-width: 640px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+h1 {
+  font-size: 1.6rem;
+  margin-bottom: 20px;
+}
+
+
+.task-form {
+  background: #fff;
+  border: 1px solid #e2e4ea;
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 20px;
+}
+
+.task-form-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.task-form-row input {
+  flex: 1;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #d7d9e0;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-family: inherit;
+}
+
+textarea {
+  resize: vertical;
+}
+
+button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  background: #3a5bfd;
+  color: #fff;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #2c47d1;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+button.secondary {
+  background: #e2e4ea;
+  color: #1f2430;
+}
+
+button.secondary:hover {
+  background: #cbced8;
+}
+
+button.danger {
+  background: #e2445c;
+}
+
+button.danger:hover {
+  background: #c2334a;
+}
+
+.form-error {
+  color: #e2445c;
+  font-size: 0.85rem;
+  margin: 6px 0 0;
+}
+
+
+.controls {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.filter-tabs {
+  display: flex;
+  gap: 6px;
+}
+
+.filter-tab {
+  background: #fff;
+  color: #1f2430;
+  border: 1px solid #d7d9e0;
+}
+
+.filter-tab.active {
+  background: #3a5bfd;
+  color: #fff;
+  border-color: #3a5bfd;
+}
+
+
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.task-item {
+  background: #fff;
+  border: 1px solid #e2e4ea;
+  border-radius: 10px;
+  padding: 12px 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.task-item.completed .task-title {
+  text-decoration: line-through;
+  color: #9aa0ae;
+}
+
+.task-item-main {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.task-item-main input[type="checkbox"] {
+  width: auto;
+  margin-top: 4px;
+}
+
+.task-title {
+  margin: 0;
+  font-weight: 600;
+}
+
+.task-description {
+  margin: 4px 0 0;
+  color: #5a5f6d;
+  font-size: 0.9rem;
+}
+
+.task-item-actions {
+  display: flex;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.task-item.editing {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.empty-state {
+  text-align: center;
+  color: #9aa0ae;
+  padding: 24px 0;
+}
